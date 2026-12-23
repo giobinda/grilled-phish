@@ -1,128 +1,117 @@
 # rank	domain	reason
-532	ipv4only.arpa	reverse-DNS entry
-667	resolver.arpa	reverse-DNS entry
-2878	oneidrive.org	looks like a fake of Microsoft: The name "oneidrive" is one letter different from "onedrive".
-3170	_wildcard_.ph	invalid or duplicate
-3752	googll.store	looks like a fake of Google: The name "googll" is one letter different from "google".
-4224	23.in-addr.arpa	reverse-DNS entry
-4542	3.in-addr.arpa	reverse-DNS entry
-5439	52.in-addr.arpa	reverse-DNS entry
-5560	54.in-addr.arpa	reverse-DNS entry
-5953	18.in-addr.arpa	reverse-DNS entry
-6535	142.in-addr.arpa	reverse-DNS entry
-6677	34.in-addr.arpa	reverse-DNS entry
-7372	44.in-addr.arpa	reverse-DNS entry
-7582	35.in-addr.arpa	reverse-DNS entry
-7761	13.in-addr.arpa	reverse-DNS entry
-9257	184.in-addr.arpa	reverse-DNS entry
-10578	192.in-addr.arpa	reverse-DNS entry
-10894	googl.com	looks like a fake of Google: The name "googl" is one letter different from "google".
-12092	173.in-addr.arpa	reverse-DNS entry
-13618	100.in-addr.arpa	reverse-DNS entry
-14574	108.in-addr.arpa	reverse-DNS entry
-14680	32.in-addr.arpa	reverse-DNS entry
-15243	64.in-addr.arpa	reverse-DNS entry
-15532	2.ip6.arpa	reverse-DNS entry
-16077	216.in-addr.arpa	reverse-DNS entry
-16392	74.in-addr.arpa	reverse-DNS entry
-16413	2.in-addr.arpa	reverse-DNS entry
-16560	8.in-addr.arpa	reverse-DNS entry
-16700	tawitter.com	looks like a fake of X / Twitter: The name "tawitter" is one letter different from "twitter".
-16852	99.in-addr.arpa	reverse-DNS entry
-17142	51.in-addr.arpa	reverse-DNS entry
-17598	15.in-addr.arpa	reverse-DNS entry
-18185	98.in-addr.arpa	reverse-DNS entry
-20081	50.in-addr.arpa	reverse-DNS entry
-20899	146.in-addr.arpa	reverse-DNS entry
-21324	204.in-addr.arpa	reverse-DNS entry
-23312	in-addr-servers.arpa	reverse-DNS entry
-23713	65.in-addr.arpa	reverse-DNS entry
-24756	_wildcard_.com.ph	invalid or duplicate
-25952	63.in-addr.arpa	reverse-DNS entry
-26189	107.in-addr.arpa	reverse-DNS entry
-26282	66.in-addr.arpa	reverse-DNS entry
-27095	microsof.net	looks like a fake of Microsoft: The name "microsof" is one letter different from "microsoft".
-27335	170.in-addr.arpa	reverse-DNS entry
-28048	16.in-addr.arpa	reverse-DNS entry
-28151	69.in-addr.arpa	reverse-DNS entry
-29191	209.in-addr.arpa	reverse-DNS entry
-31030	go0gles.cc	looks like a fake of Google: The name "go0gles" is one letter different from "google".
-31158	72.in-addr.arpa	reverse-DNS entry
-32119	185.in-addr.arpa	reverse-DNS entry
-32340	68.in-addr.arpa	reverse-DNS entry
-32617	96.in-addr.arpa	reverse-DNS entry
-33518	57.in-addr.arpa	reverse-DNS entry
-33994	143.in-addr.arpa	reverse-DNS entry
-34047	255.in-addr.arpa	reverse-DNS entry
-35065	208.in-addr.arpa	reverse-DNS entry
-36841	47.in-addr.arpa	reverse-DNS entry
-39190	224.in-addr.arpa	reverse-DNS entry
-39353	136.in-addr.arpa	reverse-DNS entry
-39375	76.in-addr.arpa	reverse-DNS entry
-39756	amazon-value-service.com	looks like a fake of Amazon: It adds words to the name "amazon" to look official, but it is not Amazon's website.
-39797	95.in-addr.arpa	reverse-DNS entry
-39985	40.in-addr.arpa	reverse-DNS entry
-40626	75.in-addr.arpa	reverse-DNS entry
-43431	instragram.com	looks like a fake of Instagram: The name "instragram" is one letter different from "instagram".
-44059	17.in-addr.arpa	reverse-DNS entry
-44439	144.in-addr.arpa	reverse-DNS entry
-44981	77.in-addr.arpa	reverse-DNS entry
-45306	162.in-addr.arpa	reverse-DNS entry
-45766	169.in-addr.arpa	reverse-DNS entry
-47010	62.in-addr.arpa	reverse-DNS entry
-47405	24.in-addr.arpa	reverse-DNS entry
-48696	128.in-addr.arpa	reverse-DNS entry
-49126	131.in-addr.arpa	reverse-DNS entry
-50047	1.in-addr.arpa	reverse-DNS entry
-51212	188.in-addr.arpa	reverse-DNS entry
-51390	45.in-addr.arpa	reverse-DNS entry
-52139	157.in-addr.arpa	reverse-DNS entry
-53917	206.in-addr.arpa	reverse-DNS entry
-53971	148.in-addr.arpa	reverse-DNS entry
-54094	135.in-addr.arpa	reverse-DNS entry
-54371	198.in-addr.arpa	reverse-DNS entry
-54675	130.in-addr.arpa	reverse-DNS entry
-55596	159.in-addr.arpa	reverse-DNS entry
-56472	20.in-addr.arpa	reverse-DNS entry
-58518	91.in-addr.arpa	reverse-DNS entry
-58867	67.in-addr.arpa	reverse-DNS entry
-59921	195.in-addr.arpa	reverse-DNS entry
-60404	whatwapp.io	looks like a fake of WhatsApp: The name "whatwapp" is one letter different from "whatsapp".
-60633	37.in-addr.arpa	reverse-DNS entry
-62028	79.in-addr.arpa	reverse-DNS entry
-63073	4.in-addr.arpa	reverse-DNS entry
-64496	213.in-addr.arpa	reverse-DNS entry
-66740	5.in-addr.arpa	reverse-DNS entry
-68905	instgram.com	looks like a fake of Instagram: The name "instgram" is one letter different from "instagram".
-69746	89.in-addr.arpa	reverse-DNS entry
-70410	46.in-addr.arpa	reverse-DNS entry
-71809	174.in-addr.arpa	reverse-DNS entry
-72205	205.in-addr.arpa	reverse-DNS entry
-73005	82.in-addr.arpa	reverse-DNS entry
-73509	140.in-addr.arpa	reverse-DNS entry
-74305	109.in-addr.arpa	reverse-DNS entry
-74408	149.in-addr.arpa	reverse-DNS entry
-74464	129.in-addr.arpa	reverse-DNS entry
-74958	92.in-addr.arpa	reverse-DNS entry
-74972	152.in-addr.arpa	reverse-DNS entry
-75368	31.in-addr.arpa	reverse-DNS entry
-75516	178.in-addr.arpa	reverse-DNS entry
-77431	71.in-addr.arpa	reverse-DNS entry
-77470	70.in-addr.arpa	reverse-DNS entry
-78633	199.in-addr.arpa	reverse-DNS entry
-84797	103.in-addr.arpa	reverse-DNS entry
-85674	171.in-addr.arpa	reverse-DNS entry
-85685	ip6-servers.arpa	reverse-DNS entry
-86511	80.in-addr.arpa	reverse-DNS entry
-86788	twiter.com	looks like a fake of X / Twitter: The name "twiter" is one letter different from "twitter".
-86830	88.in-addr.arpa	reverse-DNS entry
-86842	212.in-addr.arpa	reverse-DNS entry
-88432	amazonwebservices.com.cn	looks like a fake of Amazon: It adds words to the name "amazon" to look official, but it is not Amazon's website.
-90956	114.in-addr.arpa	reverse-DNS entry
-96146	163.in-addr.arpa	reverse-DNS entry
-96531	94.in-addr.arpa	reverse-DNS entry
-96849	85.in-addr.arpa	reverse-DNS entry
-97224	150.in-addr.arpa	reverse-DNS entry
-97428	43.in-addr.arpa	reverse-DNS entry
-97591	166.in-addr.arpa	reverse-DNS entry
-99059	207.in-addr.arpa	reverse-DNS entry
+656	resolver.arpa	reverse-DNS entry
+672	ipv4only.arpa	reverse-DNS entry
+2711	googll.store	looks like a fake of Google: The name "googll" is one letter different from "google".
+5007	23.in-addr.arpa	reverse-DNS entry
+5204	3.in-addr.arpa	reverse-DNS entry
+6001	52.in-addr.arpa	reverse-DNS entry
+6411	54.in-addr.arpa	reverse-DNS entry
+6851	18.in-addr.arpa	reverse-DNS entry
+7493	tawitter.com	looks like a fake of X / Twitter: The name "tawitter" is one letter different from "twitter".
+7936	34.in-addr.arpa	reverse-DNS entry
+8055	142.in-addr.arpa	reverse-DNS entry
+8628	35.in-addr.arpa	reverse-DNS entry
+8636	13.in-addr.arpa	reverse-DNS entry
+10356	44.in-addr.arpa	reverse-DNS entry
+10870	googl.com	looks like a fake of Google: The name "googl" is one letter different from "google".
+11095	184.in-addr.arpa	reverse-DNS entry
+12096	192.in-addr.arpa	reverse-DNS entry
+13125	173.in-addr.arpa	reverse-DNS entry
+15456	100.in-addr.arpa	reverse-DNS entry
+16038	108.in-addr.arpa	reverse-DNS entry
+16098	2.ip6.arpa	reverse-DNS entry
+17009	64.in-addr.arpa	reverse-DNS entry
+17052	8.in-addr.arpa	reverse-DNS entry
+17439	51.in-addr.arpa	reverse-DNS entry
+17743	2.in-addr.arpa	reverse-DNS entry
+18006	216.in-addr.arpa	reverse-DNS entry
+18296	32.in-addr.arpa	reverse-DNS entry
+18624	99.in-addr.arpa	reverse-DNS entry
+19569	15.in-addr.arpa	reverse-DNS entry
+20296	74.in-addr.arpa	reverse-DNS entry
+20351	98.in-addr.arpa	reverse-DNS entry
+23141	65.in-addr.arpa	reverse-DNS entry
+23728	204.in-addr.arpa	reverse-DNS entry
+24162	146.in-addr.arpa	reverse-DNS entry
+24289	50.in-addr.arpa	reverse-DNS entry
+24854	in-addr-servers.arpa	reverse-DNS entry
+26374	16.in-addr.arpa	reverse-DNS entry
+26901	63.in-addr.arpa	reverse-DNS entry
+27817	47.in-addr.arpa	reverse-DNS entry
+28677	107.in-addr.arpa	reverse-DNS entry
+30512	170.in-addr.arpa	reverse-DNS entry
+30770	66.in-addr.arpa	reverse-DNS entry
+30785	go0gles.cc	looks like a fake of Google: The name "go0gles" is one letter different from "google".
+31733	72.in-addr.arpa	reverse-DNS entry
+32416	209.in-addr.arpa	reverse-DNS entry
+34207	69.in-addr.arpa	reverse-DNS entry
+34943	185.in-addr.arpa	reverse-DNS entry
+36047	96.in-addr.arpa	reverse-DNS entry
+36049	57.in-addr.arpa	reverse-DNS entry
+36750	68.in-addr.arpa	reverse-DNS entry
+37752	255.in-addr.arpa	reverse-DNS entry
+38130	amazon-value-service.com	looks like a fake of Amazon: It adds words to the name "amazon" to look official, but it is not Amazon's website.
+38551	143.in-addr.arpa	reverse-DNS entry
+39508	208.in-addr.arpa	reverse-DNS entry
+41464	95.in-addr.arpa	reverse-DNS entry
+43334	40.in-addr.arpa	reverse-DNS entry
+43380	76.in-addr.arpa	reverse-DNS entry
+44987	224.in-addr.arpa	reverse-DNS entry
+45148	75.in-addr.arpa	reverse-DNS entry
+45647	instragram.com	looks like a fake of Instagram: The name "instragram" is one letter different from "instagram".
+47038	17.in-addr.arpa	reverse-DNS entry
+47282	136.in-addr.arpa	reverse-DNS entry
+49120	24.in-addr.arpa	reverse-DNS entry
+49686	62.in-addr.arpa	reverse-DNS entry
+50732	162.in-addr.arpa	reverse-DNS entry
+51503	144.in-addr.arpa	reverse-DNS entry
+52565	1.in-addr.arpa	reverse-DNS entry
+52944	whatwapp.io	looks like a fake of WhatsApp: The name "whatwapp" is one letter different from "whatsapp".
+53837	169.in-addr.arpa	reverse-DNS entry
+53852	45.in-addr.arpa	reverse-DNS entry
+54229	128.in-addr.arpa	reverse-DNS entry
+54856	77.in-addr.arpa	reverse-DNS entry
+56233	131.in-addr.arpa	reverse-DNS entry
+58114	188.in-addr.arpa	reverse-DNS entry
+58216	157.in-addr.arpa	reverse-DNS entry
+59240	youtu1be.com	looks like a fake of Google: The name "youtu1be" is one letter different from "youtube".
+62278	198.in-addr.arpa	reverse-DNS entry
+62569	4.in-addr.arpa	reverse-DNS entry
+64071	91.in-addr.arpa	reverse-DNS entry
+64574	135.in-addr.arpa	reverse-DNS entry
+64658	148.in-addr.arpa	reverse-DNS entry
+64756	37.in-addr.arpa	reverse-DNS entry
+65464	159.in-addr.arpa	reverse-DNS entry
+65479	20.in-addr.arpa	reverse-DNS entry
+65539	130.in-addr.arpa	reverse-DNS entry
+67848	amazonwebservices.com.cn	looks like a fake of Amazon: It adds words to the name "amazon" to look official, but it is not Amazon's website.
+68132	195.in-addr.arpa	reverse-DNS entry
+68242	5.in-addr.arpa	reverse-DNS entry
+69553	213.in-addr.arpa	reverse-DNS entry
+70118	instgram.com	looks like a fake of Instagram: The name "instgram" is one letter different from "instagram".
+71122	web-microsoft.com.cn	looks like a fake of Microsoft: It adds words to the name "microsoft" to look official, but it is not Microsoft's website.
+71939	79.in-addr.arpa	reverse-DNS entry
+72873	43.in-addr.arpa	reverse-DNS entry
+73213	67.in-addr.arpa	reverse-DNS entry
+73405	46.in-addr.arpa	reverse-DNS entry
+75482	92.in-addr.arpa	reverse-DNS entry
+76378	89.in-addr.arpa	reverse-DNS entry
+77103	174.in-addr.arpa	reverse-DNS entry
+77528	206.in-addr.arpa	reverse-DNS entry
+79736	109.in-addr.arpa	reverse-DNS entry
+80222	149.in-addr.arpa	reverse-DNS entry
+81468	140.in-addr.arpa	reverse-DNS entry
+82048	178.in-addr.arpa	reverse-DNS entry
+82639	129.in-addr.arpa	reverse-DNS entry
+83017	71.in-addr.arpa	reverse-DNS entry
+83444	82.in-addr.arpa	reverse-DNS entry
+87102	31.in-addr.arpa	reverse-DNS entry
+88801	80.in-addr.arpa	reverse-DNS entry
+88953	giftapple.net	looks like a fake of Apple: It adds words to the name "apple" to look official, but it is not Apple's website.
+91163	103.in-addr.arpa	reverse-DNS entry
+95224	199.in-addr.arpa	reverse-DNS entry
+95959	ip6-servers.arpa	reverse-DNS entry
+95998	152.in-addr.arpa	reverse-DNS entry
+96839	205.in-addr.arpa	reverse-DNS entry
+97230	212.in-addr.arpa	reverse-DNS entry
+97407	twiter.com	looks like a fake of X / Twitter: The name "twiter" is one letter different from "twitter".
